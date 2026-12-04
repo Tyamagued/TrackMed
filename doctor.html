@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="doctor.html">Doctor Dashboard</a>
+</nav>
+
+
+<div class="mobile-screen">
+
+    <div class="mobile-screen">
+
+    <header>
+        <div class="brand">
+            <div class="logo-circle"></div>
+            <h2>TrackMed</h2>
+        </div>
+
+        <div class="profile-icon">
+            <div class="profile-circle"></div>
+        </div>
+    </header>
+
+
+    <section class="welcome">
+        <h1>GOOD MORNING,<br>DR. AHMED</h1>
+    </section>
+
+
+    <section class="appointments">
+
+        <h3>Today's Appointments</h3>
+
+        <div class="appointment">
+            <div>
+                <strong>9:00 AM</strong>
+                <p>Sarah Ali</p>
+                <small>General Checkup</small>
+            </div>
+
+            <button class="status">
+                Waiting
+            </button>
+        </div>
+
+
+        <div class="appointment">
+            <div>
+                <strong>10:30 AM</strong>
+                <p>Mohammed Hassan</p>
+                <small>Follow-up Visit</small>
+            </div>
+
+            <button class="status">
+                Completed
+            </button>
+        </div>
+
+    </section>
+
+
+    <section class="queue">
+
+        <h3>Patient Queue</h3>
+
+        <div class="queue-item">
+            <div>
+                <strong>A:22</strong>
+                <p>In consultation</p>
+            </div>
+
+            <span class="green-dot"></span>
+        </div>
+
+
+        <div class="queue-item">
+            <div>
+                <strong>A:23</strong>
+                <p>Waiting</p>
+            </div>
+
+            <span class="yellow-dot"></span>
+        </div>
+
+    </section>
+
+
+</div>
+<section class="weather">
+    <h3>Today's Weather</h3>
+    <p id="weatherInfo">Loading weather...</p>
+</section>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
