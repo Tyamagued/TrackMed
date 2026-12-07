@@ -103,3 +103,227 @@ nav{
 nav p{
     font-size:12px;
 }
+
+.heart{
+    color:#168E95;
+}
+
+.med{
+    color:#29a9b0;
+}
+
+.logo{
+    color:#12394a;
+}
+
+.bell{
+    text-decoration:none;
+    font-size:22px;
+}
+
+
+/* title + back arrow */
+.notif-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:20px;
+}
+
+.notif-title h2{
+    margin:0;
+    color:#12394a;
+}
+
+.back-arrow{
+    text-decoration:none;
+    color:#12394a;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.back-arrow:hover{
+    color:#168E95;
+}
+
+
+/* tabs */
+.tabs{
+    display:flex;
+    justify-content:space-between;
+    background:#eef3f6;
+    border-radius:10px;
+    padding:5px;
+    margin-top:15px;
+}
+
+.tab{
+    background:none;
+    border:none;
+    font-size:14px;
+    color:#999;
+    padding:6px 5px;
+    cursor:pointer;
+}
+
+.tab:hover{
+    color:#168E95;
+}
+
+.tab.active{
+    color:#1565c0;
+    font-weight:bold;
+    border-bottom:3px solid #1565c0;
+}
+
+
+/* unread counter + mark all */
+.notif-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:10px;
+}
+
+.notif-actions p{
+    font-size:13px;
+    color:#555;
+}
+
+#markAllBtn{
+    background:none;
+    border:none;
+    color:#168E95;
+    font-size:13px;
+    cursor:pointer;
+    text-decoration:underline;
+}
+
+
+/* notification cards */
+.notif-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    position:relative;
+    background:#f3f8f9;
+    border-radius:10px;
+    padding:15px 12px;
+    margin-bottom:12px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.notif-card.unread{
+    background:#dcf1f3;
+    border-left:4px solid #168E95;
+}
+
+.notif-card:hover{
+    transform:scale(1.02);
+    box-shadow:0 3px 8px rgba(0,0,0,0.12);
+}
+
+.notif-icon{
+    min-width:38px;
+    height:38px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.green-bg{ background:#2ecc71; }
+.blue-bg{ background:#5dade2; }
+.orange-bg{ background:#f5891f; }
+.purple-bg{ background:#c42fd6; }
+.red-bg{ background:#ef6b6b; }
+
+.notif-text h4{
+    margin:0 0 5px 0;
+    font-size:15px;
+}
+
+.notif-text p{
+    margin:0;
+    font-size:13px;
+}
+
+.notif-time{
+    position:absolute;
+    top:8px;
+    right:10px;
+    font-size:10px;
+    color:#888;
+}
+
+.delete-btn{
+    position:absolute;
+    bottom:6px;
+    right:8px;
+    background:none;
+    border:none;
+    font-size:18px;
+    color:#999;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    color:red;
+}
+
+.empty-message{
+    display:none;
+    text-align:center;
+    color:#888;
+    margin:30px 0;
+}
+
+
+/* back to home button */
+.home-btn{
+    display:flex;
+    justify-content:space-between;
+    background:#168E95;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    padding:15px 20px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+.home-btn:hover{
+    background:#0f6d73;
+}
+
+
+/* bottom navigation links */
+.bottom-nav a{
+    text-decoration:none;
+    color:#4b8ac9;
+    font-size:12px;
+}
+
+.bottom-nav a:hover{
+    color:#168E95;
+}
+
+
+/* make it fit on small phones */
+@media (max-width:400px){
+
+    .phone{
+        width:auto;
+        margin:0;
+        border-radius:0;
+    }
+
+    .tab{
+        font-size:12px;
+    }
+}
