@@ -1,0 +1,131 @@
+notifications.html
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - TrackMed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="phone">
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span class="heart">♥</span> Track<span class="med">Med</span>
+        </div>
+
+        <a href="notifications.html" class="bell">🔔</a>
+    </header>
+
+
+   
+    <div class="notif-title">
+        <a href="index.html" class="back-arrow">&lt;</a>
+        <h2>Notifications</h2>
+    </div>
+
+
+    
+    <div class="tabs">
+        <button class="tab active" data-type="all">All</button>
+        <button class="tab" data-type="appointment">Appointments</button>
+        <button class="tab" data-type="queue">Queue</button>
+        <button class="tab" data-type="system">System</button>
+    </div>
+
+
+    
+    <div class="notif-actions">
+        <p id="unreadCount">5 unread</p>
+        <button id="markAllBtn">Mark all as read</button>
+    </div>
+
+
+   
+    <div id="notifList">
+
+        <div class="notif-card unread" data-type="appointment">
+            <div class="notif-icon green-bg">✓</div>
+            <div class="notif-text">
+                <h4>Appointment Confirmed</h4>
+                <p>Your appointment is confirmed for today at 10:00 AM.</p>
+            </div>
+            <small class="notif-time">2m ago</small>
+            <button class="delete-btn">×</button>
+        </div>
+
+        <div class="notif-card unread" data-type="queue">
+            <div class="notif-icon blue-bg">i</div>
+            <div class="notif-text">
+                <h4>Queue Update</h4>
+                <p>You are now next in line for Cardiology.</p>
+            </div>
+            <small class="notif-time">10min ago</small>
+            <button class="delete-btn">×</button>
+        </div>
+
+        <div class="notif-card unread" data-type="appointment">
+            <div class="notif-icon orange-bg">◷</div>
+            <div class="notif-text">
+                <h4>Doctor Delay</h4>
+                <p>Dr. Ahmed will be 15 minutes late.</p>
+            </div>
+            <small class="notif-time">30min ago</small>
+            <button class="delete-btn">×</button>
+        </div>
+
+        <div class="notif-card unread" data-type="system">
+            <div class="notif-icon purple-bg">◉</div>
+            <div class="notif-text">
+                <h4>Lab Results Available</h4>
+                <p>Your lab results are ready to view.</p>
+            </div>
+            <small class="notif-time">1h ago</small>
+            <button class="delete-btn">×</button>
+        </div>
+
+        <div class="notif-card unread" data-type="appointment">
+            <div class="notif-icon red-bg">▦</div>
+            <div class="notif-text">
+                <h4>Appointment Rescheduled</h4>
+                <p>Your appointment is moved to 2:00 PM.</p>
+            </div>
+            <small class="notif-time">1h ago</small>
+            <button class="delete-btn">×</button>
+        </div>
+
+    </div>
+
+    
+    <p id="emptyMessage" class="empty-message">No notifications here.</p>
+
+
+ 
+
+
+    <!-- Back to home button -->
+    <a href="index.html" class="home-btn">Back to home page <span>→</span></a>
+
+
+   
+    <nav class="bottom-nav">
+        <a href="index.html">⌂<br>Home</a>
+        <a href="appointments.html">▣<br>Appointments</a>
+        <a href="records.html">▤<br>Records</a>
+        <a href="profile.html">♙<br>Profile</a>
+    </nav>
+
+</div>
+
+
+<script src="notifications.js"></script>
+
+</body>
+</html>
