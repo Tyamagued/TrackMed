@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackMed - Check-in</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="assets/trackmed-logo.svg" alt="" class="logo-icon">
+            TrackMed
+        </a>
+        <img src="assets/bell.svg" alt="Notifications" class="header-icon">
+    </header>
+
+    <main class="container">
+
+        <a href="index.html" class="page-heading">
+            <span>‹</span>
+            <strong>Check-in</strong>
+        </a>
+
+        <section class="welcome checkin-welcome">
+            <h1>WELCOME</h1>
+            <p>Check in for your<br>appointment</p>
+        </section>
+
+        <section class="appointment-card">
+
+            <h3 class="card-title">
+                <img src="assets/calendar.svg" alt="" class="inline-icon">
+                Appointment details
+            </h3>
+
+            <form id="checkinForm">
+
+                <div class="form-group">
+                    <label for="appointmentDate">Appointment Date</label>
+                    <input type="date" id="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentId">Appointment ID</label>
+                    <input type="text" id="appointmentId"
+                        placeholder="Enter your appointment ID" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkinDepartment">Department</label>
+                    <select id="checkinDepartment" required>
+                        <option value="">Select Department</option>
+                        <option>Cardiology</option>
+                        <option>Dentistry</option>
+                        <option>Pediatrics</option>
+                        <option>General</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="main-button">
+                    <img src="assets/check-in.svg" alt="" class="button-icon">
+                    Check in
+                </button>
+
+            </form>
+
+        </section>
+
+        <div id="checkinMessage" class="message info-message" role="status">
+            <img src="assets/info.svg" alt="" class="message-icon">
+            <p>Your appointment will be verified and a queue number will be assigned.</p>
+        </div>
+
+    </main>
+
+    <nav class="bottom-nav">
+
+        <a href="index.html" class="nav-item">
+            <img src="assets/home.svg" alt="" class="nav-icon">
+            Home
+        </a>
+
+        <a href="checkin.html" class="nav-item active">
+            <img src="assets/calendar.svg" alt="" class="nav-icon">
+            Appointments
+        </a>
+
+        <a href="#" class="nav-item">
+            <img src="assets/records.svg" alt="" class="nav-icon">
+            Records
+        </a>
+
+        <a href="#" class="nav-item">
+            <img src="assets/user.svg" alt="" class="nav-icon">
+            Profile
+        </a>
+
+    </nav>
+
+</div>
+</body>
+</html>
+
+

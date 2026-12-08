@@ -103,3 +103,444 @@ nav{
 nav p{
     font-size:12px;
 }
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.app-shell {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #ffffff;
+    position: relative;
+    padding-bottom: 75px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.07);
+}
+
+.header {
+    height: 75px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #ffffff, #f0fbfa);
+}
+
+.logo-icon,
+.header-icon {
+    object-fit: contain;
+}
+
+.logo-icon {
+    width: 29px;
+    height: 29px;
+}
+
+.header-icon {
+    width: 23px;
+    height: 23px;
+}
+
+.container {
+    padding: 12px 20px 20px;
+}
+
+.welcome {
+    background-color: #4c8da9;
+    color: white;
+    border-radius: 12px;
+    padding: 17px;
+    margin-bottom: 17px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.welcome h1 {
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+.home-welcome,
+.walkin-welcome {
+    display: flex;
+    align-items: center;
+}
+
+.home-welcome,
+.checkin-welcome {
+    height: 85px;
+}
+
+.checkin-welcome h1 {
+    margin-bottom: 5px;
+}
+
+.checkin-welcome p {
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.walkin-welcome {
+    min-height: 83px;
+    margin-bottom: 12px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 0 4px 13px;
+}
+
+.service-card {
+    min-height: 83px;
+    border: 1px solid #e0e9ed;
+    background-color: #f8fbfc;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.service-card:hover {
+    background-color: #e9f6f6;
+    border-color: #a6d9d9;
+}
+
+.service-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.service-card h3 {
+    font-size: 12px;
+    line-height: 1.25;
+    color: #273e4a;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+.section-title h3 {
+    font-size: 13px;
+    color: #263b49;
+}
+
+.section-title a {
+    color: #138b91;
+    font-size: 11px;
+}
+
+.specialties {
+    margin-bottom: 13px;
+}
+
+.specialty-list {
+    border: 1px solid #e4ebef;
+    border-radius: 12px;
+    padding: 10px 4px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+
+.specialty {
+    text-align: center;
+}
+
+.specialty-icon {
+    display: block;
+    width: 39px;
+    height: 39px;
+    object-fit: contain;
+    margin: 0 auto 5px;
+}
+
+.specialty p {
+    font-size: 9px;
+    color: #384d59;
+}
+
+.notifications {
+    margin-bottom: 15px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px;
+    border: 1px solid #e2e9ed;
+    border-radius: 10px;
+    background-color: #fbfcfd;
+}
+
+.notification-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.notification-card p {
+    font-size: 10px;
+    line-height: 1.4;
+    color: #344c59;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 13px;
+    font-size: 17px;
+    color: #263b49;
+}
+
+.page-heading span {
+    color: #087d8b;
+    font-size: 25px;
+}
+
+.appointment-card,
+.walkin-card {
+    background-color: #ffffff;
+    border: 1px solid #e9eff2;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #344b58;
+}
+
+.inline-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #334b58;
+}
+
+.field-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    flex: 0 0 16px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-height: 37px;
+    padding: 9px 11px;
+    border: 1px solid #e2e9ef;
+    border-radius: 8px;
+    background-color: #f4f7fc;
+    color: #344b58;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #168d94;
+    background-color: #ffffff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #91a1ae;
+    font-size: 10px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 42px;
+}
+
+.main-button {
+    width: 100%;
+    min-height: 39px;
+    background-color: #108d91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.main-button:hover {
+    background-color: #08777e;
+}
+
+.button-icon {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+.walkin-card {
+    padding: 13px 12px;
+}
+
+.walkin-card .form-group {
+    margin-bottom: 11px;
+}
+
+.walkin-card .form-group label {
+    font-size: 11px;
+}
+
+.walkin-card .form-group input,
+.walkin-card .form-group select,
+.walkin-card .form-group textarea {
+    min-height: 35px;
+}
+
+.message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 9px;
+    background-color: #e4f6f5;
+    color: #365d65;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.message-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex: 0 0 18px;
+}
+
+.message p {
+    flex: 1;
+}
+
+.success-message {
+    background-color: #e0f5e8;
+    color: #246344;
+}
+
+.message-symbol {
+    font-size: 17px;
+    color: #168f91;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 430px;
+    height: 65px;
+    background-color: #ffffff;
+    border-top: 1px solid #edf0f2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    z-index: 10;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    font-size: 9px;
+    color: #758994;
+    height: 100%;
+}
+
+.nav-icon {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+}
+
+.nav-item.active {
+    color: #108d91;
+    font-weight: bold;
+}
+
+@media (max-width: 360px) {
+    .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .header {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .welcome {
+        padding: 14px;
+    }
+
+    .specialty-icon {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+@media (min-width: 431px) {
+    body {
+        padding: 20px 0;
+    }
+
+    .app-shell {
+        min-height: calc(100vh - 40px);
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .bottom-nav {
+        bottom: 20px;
+    }
+}
