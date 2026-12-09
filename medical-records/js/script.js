@@ -189,6 +189,12 @@ navButtons.forEach(function(button) {
 
         // Get the selected page name
         const pageName = button.getAttribute("data-page");
+        if (pageName === "Home") {
+    window.location.href = "../home.html";
+    return;
+}
+
+
 
         if (pageName === "Records") {
     recordsView.hidden = false;
