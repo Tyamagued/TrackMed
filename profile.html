@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrackMed | My Profile</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="profile">
+  <header class="topbar">
+    <a class="brand" href="appointment.html"><span class="brand-mark">♥</span><span>Track<span>Med</span></span></a>
+    <nav class="main-nav"><a href="appointment.html">Appointments</a><a class="active" href="profile.html">Profile</a><a href="index.html">Sign in</a></nav>
+    <span class="bell" aria-label="Notifications">♧</span>
+  </header>
+  <main class="profile-wrap">
+    <div class="page-heading"><div><p class="eyebrow">ACCOUNT SETTINGS</p><h1>My Profile</h1><p class="subheading">Your personal information, all in one place</p></div></div>
+    <section class="profile-card">
+      <div class="profile-hero">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=180&h=180&fit=crop&crop=faces" alt="Profile portrait" class="profile-avatar">
+        <div><h2 id="profileName">Sarah Johnson</h2><p>Patient ID: TM-024681</p><span class="member-label">TrackMed member</span></div>
+      </div>
+      <div class="section-heading"><h2>Personal Information</h2><span class="edit-hint" id="editHint">Your details</span></div>
+      <form id="profileForm">
+        <div class="profile-fields">
+          <label><span>Date of birth</span><input class="profile-input" id="dob" type="date" value="1992-03-15" disabled></label>
+          <label><span>Gender</span><select class="profile-input" id="gender" disabled><option>Female</option><option>Male</option><option>Prefer not to say</option></select></label>
+          <label><span>Blood group</span><select class="profile-input" id="blood" disabled><option>O+</option><option>A+</option><option>B+</option><option>AB+</option><option>O-</option><option>A-</option><option>B-</option><option>AB-</option></select></label>
+          <label><span>Phone</span><input class="profile-input" id="phone" type="tel" value="+1 (415) 555-0128" disabled></label>
+          <label><span>Email</span><input class="profile-input" id="email" type="email" value="sarah.johnson@example.com" disabled></label>
+          <label><span>Address</span><input class="profile-input" id="address" value="128 Maple Street, San Francisco, CA" disabled></label>
+        </div>
+        <p class="form-message" id="profileMessage" aria-live="polite"></p>
+        <div class="profile-actions"><button class="primary-btn" id="editProfileBtn" type="button">Edit Profile</button><button class="secondary-btn hidden" id="cancelEditBtn" type="button">Cancel</button><button class="primary-btn hidden" id="saveProfileBtn" type="submit">Save Changes</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="mobile-nav"><a href="appointment.html">⌂<small>Appointments</small></a><a href="profile.html" class="active">♙<small>Profile</small></a><a href="index.html">↪<small>Sign in</small></a></footer>
+</body>
+</html>
