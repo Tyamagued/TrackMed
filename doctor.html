@@ -5,105 +5,247 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Doctor Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="doctor.html">Doctor Dashboard</a>
-</nav>
+<body>
 
 
 <div class="mobile-screen">
 
-    <div class="mobile-screen">
 
-    <header>
-        <div class="brand">
-            <div class="logo-circle"></div>
-            <h2>TrackMed</h2>
+    <!-- Header -->
+    <header class="doctor-header">
+
+        <div class="greeting">
+            <h1>
+                Good Morning,<br>
+                Dr. Ahmed
+            </h1>
         </div>
 
-        <div class="profile-icon">
-            <div class="profile-circle"></div>
+
+        <div class="doctor-profile">
+            <img src="doctor.png" alt="Doctor Profile">
         </div>
+
     </header>
 
 
-    <section class="welcome">
-        <h1>GOOD MORNING,<br>DR. AHMED</h1>
-    </section>
+
+    <!-- Appointments Card -->
+    <section class="appointment-card">
+
+        <h2>Today's Appointments</h2>
 
 
-    <section class="appointments">
+        <div class="appointment-info">
 
-        <h3>Today's Appointments</h3>
+            <span class="appointment-number">
+                8
+            </span>
 
-        <div class="appointment">
-            <div>
-                <strong>9:00 AM</strong>
-                <p>Sarah Ali</p>
-                <small>General Checkup</small>
+
+            <div class="pending">
+
+                <p>
+                    3 Pending
+                </p>
+
+                <span>
+                    >
+                </span>
+
             </div>
 
-            <button class="status">
-                Waiting
-            </button>
+
         </div>
 
-
-        <div class="appointment">
-            <div>
-                <strong>10:30 AM</strong>
-                <p>Mohammed Hassan</p>
-                <small>Follow-up Visit</small>
-            </div>
-
-            <button class="status">
-                Completed
-            </button>
-        </div>
 
     </section>
 
 
-    <section class="queue">
 
-        <h3>Patient Queue</h3>
 
-        <div class="queue-item">
-            <div>
-                <strong>A:22</strong>
-                <p>In consultation</p>
-            </div>
+    <!-- Patient Queue -->
+    <section class="queue-section">
 
-            <span class="green-dot"></span>
+
+        <div class="queue-header">
+
+            <h2>
+                Patient Queue
+            </h2>
+
+
+            <span>
+                View All >
+            </span>
+
+
         </div>
 
 
-        <div class="queue-item">
-            <div>
-                <strong>A:23</strong>
-                <p>Waiting</p>
+
+
+        <div class="patient-card">
+
+
+            <div class="patient-info">
+
+                <h3>
+                    A-021
+                </h3>
+
+                <p>
+                    In Consultation
+                </p>
+
             </div>
 
-            <span class="yellow-dot"></span>
+
+            <div class="status-dot green"></div>
+
+
         </div>
+
+
+
+
+
+        <div class="patient-card">
+
+
+            <div class="patient-info">
+
+                <h3>
+                    A-022
+                </h3>
+
+                <p>
+                    Waiting
+                </p>
+
+            </div>
+
+
+            <div class="status-dot orange"></div>
+
+
+        </div>
+
+
+
+
+
+        <div class="patient-card">
+
+
+            <div class="patient-info">
+
+                <h3>
+                    A-023
+                </h3>
+
+                <p>
+                    Waiting
+                </p>
+
+            </div>
+
+
+            <div class="status-dot orange"></div>
+
+
+        </div>
+
+
 
     </section>
+
+
+
+
+
+
+    <!-- Bottom Navigation -->
+
+    <nav class="bottom-nav">
+
+
+        <div class="active">
+
+            <p>
+                ⌂
+            </p>
+
+            <span>
+                Dashboard
+            </span>
+
+        </div>
+
+
+
+        <div>
+
+            <p>
+                ♙
+            </p>
+
+            <span>
+                Patients
+            </span>
+
+        </div>
+
+
+
+
+        <div>
+
+            <p>
+                ▣
+            </p>
+
+            <span>
+                Schedule
+            </span>
+
+        </div>
+
+
+
+
+
+        <div>
+
+            <p>
+                ○
+            </p>
+
+            <span>
+                Profile
+            </span>
+
+        </div>
+
+
+    </nav>
+
 
 
 </div>
-<section class="weather">
-    <h3>Today's Weather</h3>
-    <p id="weatherInfo">Loading weather...</p>
-</section>
-</div>
+
+
+
 
 
 <script src="script.js"></script>
 
+
 </body>
+
 </html>
