@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#128d98">
+  <title>TrackMed | My Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="profile">
+  <header class="topbar">
+    <a class="brand" href="home.html"><span class="brand-mark">♥</span><span>Track<span>Med</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="home.html">Home</a><a href="appointment.html">Appointments</a><a class="active" href="profile.html">Profile</a></nav>
+    <a class="bell" href="home.html" aria-label="Go to home and notifications">♧</a>
+  </header>
+  <main class="profile-wrap">
+    <div class="page-heading"><div><p class="eyebrow">ACCOUNT SETTINGS</p><h1>My Profile</h1><p class="subheading">Your personal information, all in one place</p></div></div>
+    <section class="profile-card">
+      <div class="profile-hero"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=180&h=180&fit=crop&crop=faces" alt="Profile portrait" class="profile-avatar"><div><h2 id="profileName">TrackMed Member</h2><p>Patient ID: <span id="profilePatientId">TM-DEMO</span></p><span class="member-label">TrackMed member</span></div></div>
+      <div class="section-heading"><h2>Personal Information</h2><span class="edit-hint" id="editHint">Your details</span></div>
+      <form id="profileForm">
+        <div class="profile-fields">
+          <label><span>Date of birth</span><input class="profile-input" id="dob" type="date" disabled></label>
+          <label><span>Gender</span><select class="profile-input" id="gender" disabled><option value="">Select gender</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select></label>
+          <label><span>Blood group</span><select class="profile-input" id="blood" disabled><option value="">Select blood group</option><option>O+</option><option>A+</option><option>B+</option><option>AB+</option><option>O-</option><option>A-</option><option>B-</option><option>AB-</option></select></label>
+          <label><span>Phone</span><input class="profile-input" id="phone" type="tel" autocomplete="tel" placeholder="Enter phone number" disabled></label>
+          <label><span>Email</span><input class="profile-input" id="email" type="email" autocomplete="email" placeholder="Enter email address" disabled></label>
+          <label><span>Address</span><input class="profile-input" id="address" autocomplete="street-address" placeholder="Enter address" disabled></label>
+        </div>
+        <p class="form-message" id="profileMessage" aria-live="polite"></p>
+        <div class="profile-actions"><button class="primary-btn" id="editProfileBtn" type="button">Edit Profile</button><button class="secondary-btn hidden" id="cancelEditBtn" type="button">Cancel</button><button class="primary-btn hidden" id="saveProfileBtn" type="submit">Save Changes</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="mobile-nav"><a href="home.html">⌂<small>Home</small></a><a href="appointment.html">▦<small>Appointments</small></a><a href="profile.html" class="active">♙<small>Profile</small></a></footer>
+</body>
+</html>

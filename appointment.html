@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#128d98">
+  <title>TrackMed | Appointments</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="appointment">
+  <header class="topbar">
+    <a class="brand" href="home.html"><span class="brand-mark">♥</span><span>Track<span>Med</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="home.html">Home</a><a class="active" href="appointment.html">Appointments</a><a href="profile.html">Profile</a>
+    </nav>
+    <a class="bell" href="home.html" aria-label="Go to home and notifications">♧</a>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading"><div><p class="eyebrow">YOUR HEALTH, ORGANIZED</p><h1>Book Appointment</h1></div><span class="date-chip" id="todayDate"></span></div>
+    <section class="notice-card"><div class="notice-icon">✓</div><div><small>APPOINTMENT UPDATE</small><h3>Appointment information</h3><p>Choose a specialty, date and available time to request an appointment.</p></div><span class="notice-time">TrackMed</span></section>
+    <div class="content-grid">
+      <section class="panel doctor-panel">
+        <div class="doctor-row">
+          <img class="doctor-avatar" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=180&h=180&fit=crop&crop=faces" alt="Doctor portrait">
+          <div><h2>Dr. Sarah Ahmed</h2><p>Cardiologist</p><span class="availability">● Example doctor profile</span></div>
+        </div>
+        <h2 class="section-title">Book a new appointment</h2>
+        <form id="appointmentForm" class="booking-form">
+          <label class="field-label" for="doctor">Choose specialty</label>
+          <select class="field" id="doctor" required><option value="">Select a specialty</option><option>Cardiology</option><option>Dermatology</option><option>Pediatrics</option><option>General Medicine</option></select>
+          <div class="two-fields">
+            <div><label class="field-label" for="appointmentDate">Date</label><input class="field" type="date" id="appointmentDate" required></div>
+            <div><label class="field-label" for="appointmentTime">Time</label><select class="field" id="appointmentTime" required><option value="">Choose time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:30 AM</option><option>01:00 PM</option><option>02:30 PM</option></select></div>
+          </div>
+          <label class="field-label" for="reason">Reason for visit</label><textarea class="field textarea" id="reason" rows="3" maxlength="300" placeholder="Briefly describe your concern"></textarea>
+          <p class="form-message" id="appointmentMessage" aria-live="polite"></p>
+          <button class="primary-btn full-width" type="submit">Confirm appointment</button>
+        </form>
+      </section>
+      <aside class="updates-column">
+        <section class="panel"><div class="section-heading"><h2>Your appointment</h2><small>Saved in this browser</small></div><div id="bookingSummary" class="booking-summary"><p>You don't have a new booking yet. Complete the form to see your appointment here.</p></div></section>
+      
+    </div>
+  </main>
+  <footer class="mobile-nav"><a href="home.html">⌂<small>Home</small></a><a href="appointment.html" class="active">▦<small>Appointments</small></a><a href="profile.html">♙<small>Profile</small></a></footer>
+</body>
+</html>
