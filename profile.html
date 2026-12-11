@@ -3,38 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#128d98">
   <title>TrackMed | My Profile</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="appointment.js" defer></script>
 </head>
 <body data-page="profile">
-  <header class="topbar">
-    <a class="brand" href="appointment.html"><span class="brand-mark">♥</span><span>Track<span>Med</span></span></a>
-    <nav class="main-nav"><a href="appointment.html">Appointments</a><a class="active" href="profile.html">Profile</a><a href="index.html">Sign in</a></nav>
-    <span class="bell" aria-label="Notifications">♧</span>
-  </header>
-  <main class="profile-wrap">
-    <div class="page-heading"><div><p class="eyebrow">ACCOUNT SETTINGS</p><h1>My Profile</h1><p class="subheading">Your personal information, all in one place</p></div></div>
-    <section class="profile-card">
-      <div class="profile-hero">
-        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=180&h=180&fit=crop&crop=faces" alt="Profile portrait" class="profile-avatar">
-        <div><h2 id="profileName">Sarah Johnson</h2><p>Patient ID: TM-024681</p><span class="member-label">TrackMed member</span></div>
+  <div class="mobile-screen">
+    <div class="top-wave" aria-hidden="true"></div>
+
+    <header class="mobile-header">
+  <a href="home.html" class="logo">
+    <img src="assets/trackmed-logo.svg" alt="" class="logo-icon">
+    TrackMed
+  </a>
+
+  <a href="notifications.html" aria-label="Notifications">
+    <img src="assets/bell.svg" alt="Notifications" class="header-icon">
+  </a>
+</header>
+
+    <main class="mobile-body">
+      <div class="profile-title-block">
+        <h1>My Profile</h1>
+        <p class="subheading">Your personal information, all in one place</p>
       </div>
-      <div class="section-heading"><h2>Personal Information</h2><span class="edit-hint" id="editHint">Your details</span></div>
-      <form id="profileForm">
-        <div class="profile-fields">
-          <label><span>Date of birth</span><input class="profile-input" id="dob" type="date" value="1992-03-15" disabled></label>
-          <label><span>Gender</span><select class="profile-input" id="gender" disabled><option>Female</option><option>Male</option><option>Prefer not to say</option></select></label>
-          <label><span>Blood group</span><select class="profile-input" id="blood" disabled><option>O+</option><option>A+</option><option>B+</option><option>AB+</option><option>O-</option><option>A-</option><option>B-</option><option>AB-</option></select></label>
-          <label><span>Phone</span><input class="profile-input" id="phone" type="tel" value="+1 (415) 555-0128" disabled></label>
-          <label><span>Email</span><input class="profile-input" id="email" type="email" value="sarah.johnson@example.com" disabled></label>
-          <label><span>Address</span><input class="profile-input" id="address" value="128 Maple Street, San Francisco, CA" disabled></label>
+
+      <section class="profile-hero">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=180&h=180&fit=crop&crop=faces" alt="Profile portrait" class="profile-avatar">
+        <div>
+          <h2 id="profileName">Sarah Johnson</h2>
+          <p>Patient ID: <span id="profilePatientId">TM-1024587</span></p>
+          <span class="member-label">TrackMed member</span>
         </div>
+      </section>
+
+      <div class="section-heading">
+        <h2>Personal Information</h2>
+        <span class="edit-hint" id="editHint">Your details</span>
+      </div>
+
+      <form id="profileForm">
+        <div class="profile-fields-mobile">
+          <label class="info-row">
+            <span>Date of birth</span>
+            <input class="profile-input" id="dob" type="date" disabled>
+          </label>
+          <label class="info-row">
+            <span>Gender</span>
+            <select class="profile-input" id="gender" disabled>
+              <option value="">Select gender</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Prefer not to say</option>
+            </select>
+          </label>
+          <label class="info-row">
+            <span>Blood group</span>
+            <select class="profile-input" id="blood" disabled>
+              <option value="">Select blood group</option>
+              <option>O+</option>
+              <option>A+</option>
+              <option>B+</option>
+              <option>AB+</option>
+              <option>O-</option>
+              <option>A-</option>
+              <option>B-</option>
+              <option>AB-</option>
+            </select>
+          </label>
+          <label class="info-row">
+            <span>Phone</span>
+            <input class="profile-input" id="phone" type="tel" autocomplete="tel" placeholder="Enter phone number" disabled>
+          </label>
+          <label class="info-row">
+            <span>Email</span>
+            <input class="profile-input" id="email" type="email" autocomplete="email" placeholder="Enter email address" disabled>
+          </label>
+          <label class="info-row">
+            <span>Address</span>
+            <input class="profile-input" id="address" autocomplete="street-address" placeholder="Enter address" disabled>
+          </label>
+        </div>
+
         <p class="form-message" id="profileMessage" aria-live="polite"></p>
-        <div class="profile-actions"><button class="primary-btn" id="editProfileBtn" type="button">Edit Profile</button><button class="secondary-btn hidden" id="cancelEditBtn" type="button">Cancel</button><button class="primary-btn hidden" id="saveProfileBtn" type="submit">Save Changes</button></div>
+
+        <div class="profile-actions-mobile">
+          <button class="primary-btn full-width" id="editProfileBtn" type="button">Edit Profile</button>
+          <button class="secondary-btn hidden" id="cancelEditBtn" type="button">Cancel</button>
+          <button class="primary-btn hidden" id="saveProfileBtn" type="submit">Save Changes</button>
+        </div>
       </form>
-    </section>
-  </main>
-  <footer class="mobile-nav"><a href="appointment.html">⌂<small>Appointments</small></a><a href="profile.html" class="active">♙<small>Profile</small></a><a href="index.html">↪<small>Sign in</small></a></footer>
+    </main>
+
+    <nav class="bottom-bar" aria-label="Bottom navigation">
+      <a href="home.html" class="bottom-tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+        </svg>
+        <small>Home</small>
+      </a>
+      <a href="appointment.html" class="bottom-tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="17" rx="2"/>
+          <path d="M16 2v4M8 2v4M3 10h18"/>
+        </svg>
+        <small>Appointments</small>
+      </a>
+      <a href="records.html" class="bottom-tab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <path d="M14 2v6h6M8 13h8M8 17h5"/>
+        </svg>
+        <small>Records</small>
+      </a>
+      <a href="profile.html" class="bottom-tab active" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21a8 8 0 0 1 16 0"/>
+        </svg>
+        <small>Profile</small>
+      </a>
+    </nav>
+  </div>
 </body>
 </html>

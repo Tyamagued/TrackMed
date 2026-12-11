@@ -1,3 +1,4 @@
+
 function showFormMessage(element, message, success = true) {
     if (!element) return;
 
@@ -27,9 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const checkinForm = document.getElementById("checkinForm");
 
     if (checkinForm) {
-
         checkinForm.addEventListener("submit", (event) => {
-
             event.preventDefault();
 
             if (!checkinForm.reportValidity()) return;
@@ -49,20 +48,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 message,
                 `Demo check-in complete for appointment ${appointmentId} (${department}). Your queue number is <strong>${queueNumber}</strong>.`
             );
-
         });
-
     }
-
 
     // WALK-IN REGISTRATION
 
     const walkinForm = document.getElementById("walkinForm");
 
     if (walkinForm) {
-
         walkinForm.addEventListener("submit", (event) => {
-
             event.preventDefault();
 
             if (!walkinForm.reportValidity()) return;
@@ -84,9 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
             );
 
             walkinForm.reset();
-
         });
-
     }
 
 });

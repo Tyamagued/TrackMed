@@ -9,13 +9,16 @@
 </head>
 <body>
 <div class="app-shell">
-
+<div class="top-wave" aria-hidden="true"></div>
     <header class="header">
-        <a href="index.html" class="logo">
+        <a href="home.html" class="logo">
             <img src="assets/trackmed-logo.svg" alt="" class="logo-icon">
             TrackMed
         </a>
-        <img src="assets/bell.svg" alt="Notifications" class="header-icon">
+
+        <a href="notifications.html">
+            <img src="assets/bell.svg" alt="Notifications" class="header-icon">
+        </a>
     </header>
 
     <main class="container">
@@ -26,7 +29,7 @@
 
         <section class="services">
 
-            <a href="checkin.html" class="service-card">
+            <a href="appointment.html" class="service-card">
                 <img src="assets/book-appointment.svg" alt="" class="service-icon">
                 <h3>Book<br>Appointment</h3>
             </a>
@@ -41,7 +44,7 @@
                 <h3>Check-in</h3>
             </a>
 
-            <a href="#" class="service-card">
+            <a href="records.html" class="service-card">
                 <img src="assets/medical-records.svg" alt="" class="service-icon">
                 <h3>Medical<br>Records</h3>
             </a>
@@ -80,11 +83,11 @@
             </div>
         </section>
 
-        <section class="notifications">
+        <section class="notifications" id="notifications">
 
             <div class="section-title">
                 <h3>Notifications</h3>
-                <a href="#">See all ›</a>
+                <a href="notifications.html">See all ›</a>
             </div>
 
             <div class="notification-card">
@@ -98,22 +101,22 @@
 
     <nav class="bottom-nav">
 
-        <a href="index.html" class="nav-item active">
+        <a href="home.html" class="nav-item active">
             <img src="assets/home.svg" alt="" class="nav-icon">
             Home
         </a>
 
-        <a href="checkin.html" class="nav-item">
+        <a href="appointment.html" class="nav-item">
             <img src="assets/calendar.svg" alt="" class="nav-icon">
             Appointments
         </a>
 
-        <a href="#" class="nav-item">
+        <a href="records.html" class="nav-item">
             <img src="assets/records.svg" alt="" class="nav-icon">
             Records
         </a>
 
-        <a href="#" class="nav-item">
+        <a href="profile.html" class="nav-item">
             <img src="assets/user.svg" alt="" class="nav-icon">
             Profile
         </a>

@@ -3,40 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#128d98">
   <title>TrackMed | Sign In</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="appointment.js" defer></script>
 </head>
 <body data-page="signup">
   <main class="auth-shell">
-    <a class="brand brand-large" href="index.html"><span class="brand-mark">♥</span><span>Track<span>Med</span></span></a>
+    <a class="logo" href="index.html" aria-label="TrackMed sign in">
+      <img src="assets/trackmed-logo.svg" alt="" class="logo-icon">
+      TrackMed
+    </a>
     <section class="auth-card">
       <div class="auth-banner"><h1>SIGN IN</h1></div>
       <h2>How will you use TrackMed?</h2>
       <form id="signupForm">
-        <div class="role-list">
-          <label class="role-option selected">
-            <input type="radio" name="role" value="Patient" checked>
-            <span class="role-icon">♙</span><span><strong>Patient</strong><small>Appointments, records and your care</small></span>
-          </label>
-          <label class="role-option">
-            <input type="radio" name="role" value="Doctor">
-            <span class="role-icon">✚</span><span><strong>Doctor</strong><small>Patient care and daily appointments</small></span>
-          </label>
-          <label class="role-option">
-            <input type="radio" name="role" value="Receptionist">
-            <span class="role-icon">♧</span><span><strong>Receptionist</strong><small>Check-ins, bookings and queues</small></span>
-          </label>
+        <div class="role-list" role="radiogroup" aria-label="Choose your role">
+          <label class="role-option selected"><input type="radio" name="role" value="Patient" checked><span class="role-icon">♙</span><span><strong>Patient</strong><small>Appointments, records and your care</small></span></label>
+          <label class="role-option"><input type="radio" name="role" value="Doctor"><span class="role-icon">✚</span><span><strong>Doctor</strong><small>Patient care and daily appointments</small></span></label>
+          <label class="role-option"><input type="radio" name="role" value="Receptionist"><span class="role-icon">♧</span><span><strong>Receptionist</strong><small>Check-ins, bookings and queues</small></span></label>
         </div>
         <label class="field-label" for="fullName">Name</label>
-        <input class="field" id="fullName" name="fullName" placeholder="Enter full name" required minlength="2">
+        <input class="field" id="fullName" name="fullName" autocomplete="name" placeholder="Enter full name" required minlength="2">
         <label class="field-label" for="password">Enter your Password</label>
-        <input class="field" id="password" name="password" type="password" placeholder="Enter password" required minlength="6">
+        <input class="field" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required minlength="6">
         <p class="form-message" id="signupMessage" aria-live="polite"></p>
-        <button class="primary-btn full-width" type="submit">Sign in as patient</button>
+        <button class="primary-btn full-width" type="submit" id="signInButton">Sign in as patient</button>
       </form>
-      <p class="auth-foot">New patient? <a href="#signup" id="createAccountLink">Create an account</a></p>
-      <p class="auth-foot muted">Demo project: details are saved only in this browser.</p>
+      <p class="auth-foot">New patient? <a href="#create-account" id="createAccountLink">Create an account</a></p>
+      <p class="auth-foot muted">Demo project: account details are saved only in this browser.</p>
     </section>
   </main>
 </body>
