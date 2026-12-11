@@ -2106,9 +2106,7 @@ body:has(.app-container) {
     font-weight: 700;
 }
 
-/* =========================================================
-   RESPONSIVE BREAKPOINTS
-   ========================================================= */
+
 
 @media (max-width: 500px) {
     body:has(.phone-frame) {
@@ -2215,4 +2213,20 @@ body:has(.app-container) {
         flex-direction: column;
         gap: 4px;
     }
+}
+
+.app-container > .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    width: 100%;
+    max-width: 402px;
+    padding: 9px 6px calc(11px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    border-top: 1px solid #e6eef2;
+    background: #ffffff;
 }
