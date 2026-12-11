@@ -9,7 +9,7 @@
 </head>
 <body>
 <div class="app-shell">
-
+<div class="top-wave" aria-hidden="true"></div>
     <header class="header">
         <a href="home.html" class="logo">
             <img src="assets/trackmed-logo.svg" alt="" class="logo-icon">
@@ -80,29 +80,38 @@
 
     </main>
 
-    <nav class="bottom-nav">
+  <nav class="bottom-nav" aria-label="Bottom navigation">
+  <a href="home.html" class="nav-item">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+    </svg>
+    <small>Home</small>
+  </a>
 
-        <a href="home.html" class="nav-item">
-            <img src="assets/home.svg" alt="" class="nav-icon">
-            Home
-        </a>
+  <a href="appointment.html" class="nav-item active" aria-current="page">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3" y="4" width="18" height="17" rx="2"/>
+      <path d="M16 2v4M8 2v4M3 10h18"/>
+    </svg>
+    <small>Appointments</small>
+  </a>
 
-        <a href="appointment.html" class="nav-item active">
-            <img src="assets/calendar.svg" alt="" class="nav-icon">
-            Appointments
-        </a>
+  <a href="records.html" class="nav-item">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <path d="M14 2v6h6M8 13h8M8 17h5"/>
+    </svg>
+    <small>Records</small>
+  </a>
 
-        <a href="records.html" class="nav-item">
-            <img src="assets/records.svg" alt="" class="nav-icon">
-            Records
-        </a>
-
-        <a href="profile.html" class="nav-item">
-            <img src="assets/user.svg" alt="" class="nav-icon">
-            Profile
-        </a>
-
-    </nav>
+  <a href="profile.html" class="nav-item">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 21a8 8 0 0 1 16 0"/>
+    </svg>
+    <small>Profile</small>
+  </a>
+</nav>
 
 </div>
 </body>
