@@ -91,4 +91,3 @@ markAllBtn.addEventListener("click", function () {
 
 updateCount();
 showNotifications();
-getQuote();
