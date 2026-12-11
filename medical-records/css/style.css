@@ -1,5 +1,5 @@
 
-/* General page settings */
+
 
 * {
     box-sizing: border-box;
@@ -12,7 +12,7 @@ body {
     color: #183b4a;
 }
 
-/* Main application container */
+
 
 .app-container {
     width: 100%;
@@ -24,7 +24,7 @@ body {
     position: relative;
 }
 
-/* Header */
+
 
 .header {
     display: flex;
@@ -58,7 +58,7 @@ body {
     cursor: pointer;
 }
 
-/* Page heading */
+
 
 .page-heading h1 {
     font-size: 21px;
@@ -72,7 +72,7 @@ body {
     margin-top: 0;
 }
 
-/* Tabs */
+
 
 .tabs {
     display: flex;
@@ -97,7 +97,7 @@ body {
     color: white;
 }
 
-/* Medical History */
+
 
 .medical-history h2 {
     font-size: 16px;
@@ -138,7 +138,7 @@ body {
     color: #0799a6;
 }
 
-/* Document Management */
+
 
 .document-management {
     margin-top: 24px;
@@ -173,7 +173,7 @@ body {
     background-color: #d5e9ec;
 }
 
-/* Lab Results Notification */
+
 
 .lab-notification {
     background-color: #ddf3f3;
@@ -195,7 +195,7 @@ body {
     margin: 0;
 }
 
-/* Bottom Navigation */
+
 
 .bottom-navigation {
     display: flex;
@@ -236,9 +236,9 @@ body {
     color: #1095a0;
 }
 
-/* Responsive Design */
 
-/* Small mobile screens */
+
+
 @media (max-width: 360px) {
 
     .app-container {
@@ -259,7 +259,7 @@ body {
 
 }
 
-/* Larger screens */
+
 @media (min-width: 600px) {
 
     .app-container {
@@ -271,7 +271,7 @@ body {
 
 }
 
-/* Weather Card */
+
 
 .weather-card {
     background-color: #eaf5f6;
@@ -329,7 +329,7 @@ body {
 .weather-credit a {
     color: #1095a0;
 }
-/* Lab Results View */
+
 .lab-results-view {
     padding: 16px 0;
 }
@@ -370,7 +370,7 @@ body {
     font-size: 12px;
     font-weight: bold;
 }
-/* Medical Document Preview */
+
 .document-preview {
     position: fixed;
     inset: 0;
@@ -423,7 +423,7 @@ body {
 .preview-content small {
     color: #84949a;
 }
-/* Visit History View */
+
 #visit-history-view {
     padding: 16px 0;
 }
@@ -437,7 +437,7 @@ body {
 #visit-history-view .lab-result-card {
     margin-bottom: 14px;
 }
-/* Prescriptions View */
+
 #prescriptions-view {
     padding: 16px 0;
 }
@@ -451,7 +451,7 @@ body {
 #prescriptions-view .lab-result-card {
     margin-bottom: 14px;
 }
-/* Medical Reports View */
+
 #medical-reports-view {
     padding: 16px 0;
 }

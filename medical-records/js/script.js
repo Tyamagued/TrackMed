@@ -1,5 +1,5 @@
 
-// Get the two tab buttons
+
 const recordsTab = document.getElementById("recordsTab");
 const labTab = document.getElementById("labTab");
 
@@ -83,13 +83,13 @@ backFromReports.addEventListener("click", function() {
 
 
 
-// Get document management buttons
+
 const viewButton = document.getElementById("viewButton");
 const downloadButton = document.getElementById("downloadButton");
 const shareButton = document.getElementById("shareButton");
 const printButton = document.getElementById("printButton");
 
-// View button
+
 const documentPreview = document.getElementById("documentPreview");
 const closePreview = document.getElementById("closePreview");
 
@@ -101,7 +101,7 @@ closePreview.addEventListener("click", function() {
     documentPreview.hidden = true;
 });
 
-// Download button
+
 downloadButton.addEventListener("click", function() {
     const report = `
 TRACKMED
@@ -131,7 +131,7 @@ Sample document — not real patient information.
     URL.revokeObjectURL(url);
 });
 
-// Share button
+
 shareButton.addEventListener("click", async function() {
     const reportText = `
 TrackMed - Medical Report
@@ -160,7 +160,7 @@ Sample document — not real patient information.
     }
 });
 
-// Request Print button
+
 printButton.addEventListener("click", function() {
     const confirmed = confirm(
         "Would you like to request a printed copy of your medical report?"
@@ -171,26 +171,35 @@ printButton.addEventListener("click", function() {
     }
 });
 
-// Select all navigation buttons
+
 const navButtons = document.querySelectorAll(".nav-button");
 
-// Add click events to navigation buttons
+
 navButtons.forEach(function(button) {
 
     button.addEventListener("click", function() {
 
-        // Remove selected class from all buttons
+       
         navButtons.forEach(function(navButton) {
             navButton.classList.remove("selected");
         });
 
-        // Highlight the clicked button
+       
         button.classList.add("selected");
 
-        // Get the selected page name
+      
         const pageName = button.getAttribute("data-page");
         if (pageName === "Home") {
     window.location.href = "../home.html";
+    return;
+}
+if (pageName === "Appointments") {
+    window.location.href = "../appointment.html";
+    return;
+}
+
+if (pageName === "Profile") {
+    window.location.href = "../profile.html";
     return;
 }
 
@@ -211,16 +220,16 @@ navButtons.forEach(function(button) {
 
 });
 
-// Get the weather button and display areas
+
 const weatherButton = document.getElementById("weather-button");
 const weatherContent = document.getElementById("weather-content");
 const weatherStatus = document.getElementById("weather-status");
 const weatherLocation = document.getElementById("weather-location");
 
-// When the user clicks the weather button
+
 weatherButton.addEventListener("click", function() {
 
-    // Check if the browser supports location
+    
     if (!navigator.geolocation) {
         weatherStatus.textContent =
             "Your browser does not support location services.";
@@ -229,12 +238,12 @@ weatherButton.addEventListener("click", function() {
 
     weatherStatus.textContent = "Getting your location...";
 
-    // Ask the user for their location
+   
     navigator.geolocation.getCurrentPosition(
 
         async function(position) {
 
-            // Get latitude and longitude
+            
             const latitude = position.coords.latitude;
             const longitude = position.coords.longitude;
 
@@ -242,24 +251,24 @@ weatherButton.addEventListener("click", function() {
 
             try {
 
-                // Build the API address
+                
                 const apiURL =
                     `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=auto`;
 
-                // Request weather data
+               
                 const response = await fetch(apiURL);
 
                 if (!response.ok) {
                     throw new Error("Weather request failed.");
                 }
 
-                // Convert the response into JavaScript data
+                
                 const data = await response.json();
 
-                // Get the current weather information
+                
                 const weather = data.current;
 
-                // Display the weather
+              
                 weatherLocation.textContent = "Your location";
 
                 weatherContent.innerHTML = `
