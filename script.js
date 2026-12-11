@@ -1,4 +1,4 @@
-// TrackMed demo interactions. This project stores demo profile data in this browser only.
+
 const $ = (id) => document.getElementById(id);
 const readUser = () => {
   try { return JSON.parse(localStorage.getItem("trackmedUser") || "null"); }
@@ -7,7 +7,7 @@ const readUser = () => {
 const saveUser = (user) => localStorage.setItem("trackmedUser", JSON.stringify(user));
 
 document.addEventListener("DOMContentLoaded", () => {
-  // SIGN-UP PAGE
+ 
   if (document.body.dataset.page === "signup") {
     const form = $("signupForm");
     const roleRadios = document.querySelectorAll('input[name="role"]');
@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-    // APPOINTMENT PAGE
+
   if (document.body.dataset.page === "appointment") {
     const date = new Date();
 
@@ -66,7 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // PROFILE PAGE
   if (document.body.dataset.page === "profile") {
     const user = readUser();
     if (user?.name) $("profileName").textContent = user.name;
